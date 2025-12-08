@@ -1,0 +1,160 @@
+:root {
+    --yasil: #a1c927; 
+    --qirmizi: #fd634d;
+}
+header {
+    position: relative;
+    min-height: 100vh;
+    background: url('../img/headergb.jpg') 55% 50%/cover;
+    text-align: center;
+}
+nav { padding: 4.4vh 3.1vw }
+menu { padding: 10px 0 0 0 }
+menu li a {
+    font: bold .8em "Avenir Next Rounded Std", sans-serif;
+    letter-spacing: 1px;
+    color:white;
+}
+.p1 {
+    font-family: "Proxima Nova";
+    padding: 15px;
+    line-height: 24px;
+}
+.p2{
+    font: .8em "Open Sans" ;
+    line-height: 26px;
+}
+a{font-family: "Proxima Nova";}
+h1, h5 {
+    font-family: 'Myriad Pro', sans-serif;
+    color:white;
+}
+h1 { 
+    font-size: 2em; 
+    padding: 16px 0;
+}
+h2 { font: 300 2em 'Open Sans', sans-serif;}
+h3 { font: 400 1.5em 'Open Sans', sans-serif;}
+h5 {
+    font-size: 1em;
+    letter-spacing: 3px;
+}
+h6 {
+    font: .9em 'Montserrat';
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+.readmore{
+    color:var(--yasil);
+    text-decoration: underline;
+}
+.fruits{width: 33px; height: 33px;}
+#title { 
+    position: absolute;
+    width: 100%;
+    bottom: 14vh;
+}
+article.col25 i { font-size: 3em; }
+.p-divs { padding: 60px}
+.ps { padding: 70px 0}
+.ps article { padding: 35px 10px; }  
+.bg-yasil { background-color: var(--yasil) }
+.bg-qirmizi { background-color: var(--qirmizi) }
+.bg-ag { background-color: #fff }
+.txt-yasil { color: var(--yasil) }
+.txt-qirmizi { color: var(--qirmizi) }
+.txt-ag { color: #fff }
+.vh50 { height: 50vh;}
+.acenter {text-align: center;}
+#fitnessfirst { background: url('../img/fitnessfirst.jpg') center/cover;}
+#yourbody { background: url('../img/yourbody.jpg') center/cover;}
+#lifestyle { background: url('../img/lifestyle.jpg') center/cover;}
+#summeroffun { background: url('../img/summeroffun.jpg') center/cover;}
+#grape { background: url('../img/grape.jpg') center/cover;}
+#mango { background: url('../img/mango.jpg') center/cover;}
+.footerbg{
+    background: url(../img/footerbg.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+.footerr{background-color: #0c1119;}
+.footerh1{
+    font:2em "Open Sans";
+    line-height: 40px;
+    color:white;
+    font-weight: 400;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40vh;
+}
+.footerp{
+    font: 1em "Open Sans";
+    color:white;
+    font-weight: 400;
+    text-align: center;
+}
+.f{padding: 10px;}
+.px51{
+    width: 51px;
+    height: 51px;
+}
+.yourname{
+    width: 201px;
+    height: 49px;
+    border-radius: 5px;
+}
+.youremail{
+    width: 340px;
+    height: 49px;
+    border-radius: 5px;
+}
+.joinnewsletter{
+    width: 182px;
+    height: 49px;
+    border-radius: 5px;
+    background-color:var(--yasil);
+}
+.jn{
+    font: bold 0.9em "Proxima Nova";
+    line-height: 30px;
+    color: #fff;
+}
+.input{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+}
+@media only screen and (min-width: 768px) {
+    .container { 
+        max-width: 1180px;
+        margin: auto;
+    }
+    header { text-align: initial; }
+    menu { float: right }
+    menu li { 
+        display: inline-block; 
+        padding: 0 1.85vw;
+    }
+    #title { 
+        width: initial;
+        left: 7.2vw; 
+    }
+    h1, h2 { font-size: 2.5em; }
+    h5 {
+        text-align: right;
+        padding: 0 20px;
+    }
+    .row::after {
+        display: table;
+        content: '';
+        clear: both;
+    }
+    .col33 { width: 33.33%; }
+    .col66 { width: 66.66%; }
+    .col25 { width: 25%; }
+    .fleft { float: left; }
+    .fright { float: right; }
+}
